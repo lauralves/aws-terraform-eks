@@ -3,7 +3,10 @@ variable "project_name" {
 }
 
 variable "tags_dev" {
-  default = ""
+  default = {
+    Name        = "Develop Environment"
+    Environment = "dev"
+  }
 }
 
 variable "region_default" {
