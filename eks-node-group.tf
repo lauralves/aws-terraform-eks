@@ -5,7 +5,7 @@ resource "aws_eks_node_group" "node_group" {
   subnet_ids      = aws_subnet.subnet_public[*].id
   disk_size       = 50
   instance_types  = [var.instance_type]
-
+  region          = "us-east-1"
   scaling_config {
     desired_size = 2
     max_size     = 3
